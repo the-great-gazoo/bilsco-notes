@@ -9,6 +9,8 @@ Before returning to university I worked for thirty years in paramedic and fire s
 
 This is the informal side: what I'm building, what I'm learning, and things I'd like to pass along. Pages change as I learn more.
 
+More [[About Me|about me]], or the formal version in [[CV|my CV]].
+
 ## Projects
 
 What I'm tinkering with, and why. Start at [[Projects/index|Current tech projects]].
